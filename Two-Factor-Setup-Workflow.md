@@ -67,3 +67,10 @@ Here are few screenshots of the two-factor setup (both OTP and U2F) by various p
 
 ### Login - U2F
 ![Login - U2F](https://danw.io/wp-content/uploads/sites/2/2016/04/dropbox-sign-in-2fa.png)
+
+
+## Mobile Authentication
+
+When services request FIDO U2F authentication on mobile, the following screen is displayed on Android; allowing the user to utilise an NFC-capable U2F Security Key.
+
+![U2F on Android](https://danw.io/wp-content/uploads/sites/2/2016/04/fido-u2f-over-nfc-android.png)
